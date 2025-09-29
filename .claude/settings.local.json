@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(if exist \"db.json\" echo exists)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
